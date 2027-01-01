@@ -1,0 +1,21 @@
++incdir+../vip/apb
++incdir+../vip/axi
++incdir+../vip/hyperram
++incdir+../ral
++incdir+../env
++incdir+../seq
++incdir+../tests
+-f rtl.f
+../vip/apb/apb_if.sv
+../vip/axi/axi_if.sv
+../vip/hyperram/hyperbus_if.sv
+../env/ctrl_if.sv
+../vip/apb/apb_pkg.sv
+../vip/axi/axi_pkg.sv
+../vip/hyperram/hyperram_pkg.sv
+../ral/hr_ral_pkg.sv
+../env/hr_env_pkg.sv
+../seq/hr_seq_pkg.sv
+../tests/hr_test_pkg.sv
+../tb/hr_sva.sv
+../tb/tb_top.sv
